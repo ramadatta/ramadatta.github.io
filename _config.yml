@@ -9,7 +9,6 @@ description: >-
   clinical genomics • Translational multi-omics for target discovery & biomarkers.
 author:
   name: Datta
-  email: ramadatta.g88@gmail.com
   bio: "Computational biologist and doctoral researcher; single-cell and translational multi-omics in lung fibrosis/IPF"
 
 # Google Analytics measurement ID (loaded on the live site only; remove the line to disable)
@@ -67,7 +66,6 @@ defaults:
 social:
   github: ramadatta
   linkedin: prakki-sai-rama-sridatta-data
-  email: ramadatta.g88@gmail.com
 
 # ==============================================================================
 # Theme Settings

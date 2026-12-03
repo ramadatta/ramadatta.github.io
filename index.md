@@ -22,7 +22,6 @@ links:
   - { label: "LinkedIn", url: "https://www.linkedin.com/in/prakki-sai-rama-sridatta-data/" }
   - { label: "BioStars", url: "https://www.biostars.org/u/3738/" }
   - { label: "YouTube", url: "https://www.youtube.com/@asearchforsolutions" }
-  - { label: "Email", url: "mailto:ramadatta.g88@gmail.com" }
 ---
 
 <div class="home-open">
@@ -30,14 +29,14 @@ links:
   <p class="home-open-lead">Seeking <strong>Senior Scientist</strong> and <strong>Computational Biologist / Scientist</strong> roles in therapeutics companies: <strong>Translational Multi-omics, Target Discovery &amp; Biomarkers</strong>, with a focus on <strong>single-cell and spatial biology</strong>.</p>
   <p class="home-open-meta">Based in Munich, Germany</p>
   <div class="home-open-actions">
-    <a class="home-btn home-btn--primary" href="mailto:ramadatta.g88@gmail.com?subject=Opportunity">Get in touch</a>
+    <a class="home-btn home-btn--primary" href="https://www.linkedin.com/in/prakki-sai-rama-sridatta-data/" target="_blank" rel="noopener noreferrer">Get in touch</a>
     <a class="home-btn" href="{{ '/assets/pdf/Prakki_CV.pdf' | relative_url }}" download>Download CV</a>
   </div>
 </div>
 
 <div class="home-news">
   <b>News</b>
-  <p>Presented a <a href="https://doi.org/10.1183/23120541.LSC-2026.PS336" target="_blank" rel="noopener noreferrer">poster</a> at the Lung Science Conference (2026), Estoril, Portugal · Awarded the <a href="https://www.cpc-researchschool.org/news-events/news/news/article/33306/index.html" target="_blank" rel="noopener noreferrer">EHLRS Grant (2025)</a> for <em>PULP-in-PEAR</em>.</p>
+  <p>Built <em>MediMe</em>, an AI voice patient for medical-student consultation practice, at <a href="https://www.linkedin.com/posts/prakki-sai-rama-sridatta-data_hackatum-medicaleducation-ai-activity-7533310917413855232-Uqvp" target="_blank" rel="noopener noreferrer">hackaTUM 2026</a> (Avelios Medical challenge) · Presented a <a href="https://doi.org/10.1183/23120541.LSC-2026.PS336" target="_blank" rel="noopener noreferrer">poster</a> at the Lung Science Conference (2026), Estoril, Portugal · Awarded the <a href="https://www.cpc-researchschool.org/news-events/news/news/article/33306/index.html" target="_blank" rel="noopener noreferrer">EHLRS Grant (2025)</a> for <em>PULP-in-PEAR</em>.</p>
 </div>
 
 <section id="about" class="home-section">
@@ -442,6 +441,17 @@ links:
       <a class="home-card-link" href="https://www.youtube.com/@asearchforsolutions" target="_blank" rel="noopener noreferrer">A Search For Solutions ↗</a>
     </div>
     <div class="home-card">
+      <span class="home-card-kicker">Hackathon · Nov 2026</span>
+      <h3>hackaTUM 2026: MediMe</h3>
+      <p>48-hour build for the Avelios Medical challenge with Yunes Mahan and Saad Ali: an AI patient that medical students interview by voice, with a 3D avatar, facts revealed only to the right questions, and OSCE-style feedback. I built the patient cases and data (clinical cases as knowledge graphs) and the pitch.</p>
+      <div class="home-card-links">
+        <a href="https://youtube.com/watch?v=wmte7Qu5dco" target="_blank" rel="noopener noreferrer">Demo ↗</a>
+        <a href="https://github.com/yunes-mahan/MediMe_hackaTum-2026" target="_blank" rel="noopener noreferrer">Code ↗</a>
+        <a href="https://devpost.com/software/casetalk" target="_blank" rel="noopener noreferrer">Devpost ↗</a>
+        <a href="https://www.linkedin.com/posts/prakki-sai-rama-sridatta-data_hackatum-medicaleducation-ai-activity-7533310917413855232-Uqvp" target="_blank" rel="noopener noreferrer">LinkedIn post ↗</a>
+      </div>
+    </div>
+    <div class="home-card">
       <span class="home-card-kicker">Blogger · archive</span>
       <h3>Blog</h3>
       <p>Fixes in software/bugs/myrants in the past years</p>
@@ -518,10 +528,6 @@ links:
 
   <p>I'd be happy to connect! Feel free to reach out:</p>
 
-  <div class="home-row">
-    <span class="home-date">Email</span>
-    <div><a href="mailto:ramadatta.g88@gmail.com">ramadatta.g88@gmail.com</a></div>
-  </div>
   <div class="home-row">
     <span class="home-date">LinkedIn</span>
     <div><a href="https://www.linkedin.com/in/prakki-sai-rama-sridatta-data/" target="_blank" rel="noopener noreferrer">prakki-sai-rama-sridatta-data</a></div>
